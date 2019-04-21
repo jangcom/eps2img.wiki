@@ -86,7 +86,9 @@
 
 <h1 id="SEE-ALSO">SEE ALSO</h1>
 
-<p>perl(1), moose(3), gs(1), inkscape(1)</p>
+<p>moose(3), gs(1), inkscape(1)</p>
+
+<p><a href="https://github.com/jangcom/eps2img">eps2img on GitHub</a></p>
 
 <h1 id="AUTHOR">AUTHOR</h1>
 
