@@ -2,6 +2,7 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
+<title>eps2img - Convert PS/EPS files to raster and vector images</title>
 <meta http-equiv="content-type" content="text/html; charset=utf-8" />
 <link rev="made" href="mailto:" />
 </head>
@@ -30,7 +31,7 @@
 <h1 id="SYNOPSIS">SYNOPSIS</h1>
 
 <pre><code>    perl eps2img.pl [ps_file ...|-all] [-out=format ...] [-raster_dpi=int]
-                    [-nofm] [-nopause]</code></pre>
+                    [-pdfversion=version] [-nofm] [-nopause]</code></pre>
 
 <h1 id="DESCRIPTION">DESCRIPTION</h1>
 
@@ -64,6 +65,10 @@
         Raster (.png and .jpg) resolution.
         Default 300, sane range 100--600.
 
+    -pdfversion=version (-short form: -pdf, default: 1.4)
+        The version of converted PDF files. The latest PDF version allowed
+        is subject to your Ghostscript version.
+
     -nofm
         The front matter will not be displayed at the beginning of the program.
 
@@ -73,10 +78,10 @@
 
 <h1 id="EXAMPLES">EXAMPLES</h1>
 
-<pre><code>    perl eps2img.pl ./examples/tiger.ps -raster_dpi=400
-    perl eps2img.pl kuro_shiba.eps mame_shiba.eps -o=jpg -raster_dpi=600
+<pre><code>    perl eps2img.pl kuro_shiba.eps mame_shiba.eps -o=jpg -raster_dpi=600
     perl eps2img.pl -a -o=png_trn,jpg -raster_dpi=200 -nofm
-    perl eps2img.pl -a -o=all</code></pre>
+    perl eps2img.pl -a -o=all
+    perl eps2img.pl ./samples/tiger.eps -o=pdf -pdf=1.7</code></pre>
 
 <h1 id="REQUIREMENTS">REQUIREMENTS</h1>
 
@@ -85,8 +90,6 @@
     Ghostscript, Inkscape</code></pre>
 
 <h1 id="SEE-ALSO">SEE ALSO</h1>
-
-<p>moose(3), gs(1), inkscape(1)</p>
 
 <p><a href="https://github.com/jangcom/eps2img">eps2img on GitHub</a></p>
 
