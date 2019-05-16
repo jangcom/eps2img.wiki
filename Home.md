@@ -30,14 +30,17 @@
 <h1 id="SYNOPSIS">SYNOPSIS</h1>
 
 <pre><code>    perl eps2img.pl [ps_file ...|-all] [-out=format ...] [-raster_dpi=int]
-                    [-pdfversion=version] [-nofm] [-nopause]</code></pre>
+                    [-pdfversion=version] [-nocrop] [-nofm] [-nopause]</code></pre>
 
 <h1 id="DESCRIPTION">DESCRIPTION</h1>
 
 <pre><code>    eps2img wraps Ghostscript and Inkscape to ease
     converting PS/EPS files to raster and vector images.
     eps2img uses Image.pm, a Moose class written by the author:
-        eps2img.pl --- Image.pm --- Ghostscript, Inkscape</code></pre>
+        eps2img.pl --- Image.pm --- Ghostscript, Inkscape
+
+    If you want to animate the rasterized images, consider using img2ani,
+    a sister program written by the author. See &quot;SEE ALSO&quot; below.</code></pre>
 
 <h1 id="OPTIONS">OPTIONS</h1>
 
@@ -65,8 +68,11 @@
         Default 300, sane range 100--600.
 
     -pdfversion=version (-short form: -pdf, default: 1.4)
-        The version of converted PDF files. The latest PDF version allowed
+        The version of converted PDF files. The available version
         is subject to your Ghostscript version.
+
+    -nocrop
+        EPS files will not be cropped when rasterized.
 
     -nofm
         The front matter will not be displayed at the beginning of the program.
@@ -92,9 +98,11 @@
 
 <p><a href="https://github.com/jangcom/eps2img">eps2img on GitHub</a></p>
 
+<p>Want to animate the rasterized images? Check out the sister program: <a href="https://github.com/jangcom/img2ani">img2ani on GitHub</a></p>
+
 <h1 id="AUTHOR">AUTHOR</h1>
 
-<p>Jaewoong Jang &lt;jan9@korea.ac.kr&gt;</p>
+<p>Jaewoong Jang &lt;jangj@korea.ac.kr&gt;</p>
 
 <h1 id="COPYRIGHT">COPYRIGHT</h1>
 
